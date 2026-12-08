@@ -436,6 +436,19 @@ Kepala desa berharap kegiatan ini terus berlangsung. Menurutnya, perpustakaan ke
   {
     "id": 25,
     "type": "single",
+    
+      "passageTitle": "Hemat Air, Selamatkan Masa Depan",
+    
+     "passage": `Setiap hari Rabu, sebuah mobil perpustakaan keliling mengunjungi Desa Sukamaju. Mobil tersebut membawa berbagai jenis buku, mulai dari cerita anak hingga buku pengetahuan. Anak-anak biasanya berkumpul di balai desa untuk membaca buku yang mereka sukai.
+
+Pada awalnya, hanya sedikit anak yang datang. Sebagian anak menganggap membaca buku sebagai kegiatan yang membosankan. Namun, petugas perpustakaan mengadakan kegiatan membaca cerita bersama dan kuis sederhana. Anak-anak yang berhasil menjawab pertanyaan mendapatkan pembatas buku sebagai hadiah.
+
+Kegiatan tersebut membuat suasana membaca menjadi lebih menarik. Jumlah pengunjung pun bertambah. Beberapa anak bahkan mulai meminjam buku untuk dibaca di rumah.
+
+Mira, salah satu pengunjung, merasa senang karena dapat membaca buku tanpa harus pergi jauh ke kota. Ia juga mengajak teman-temannya untuk datang setiap minggu.
+
+Kepala desa berharap kegiatan ini terus berlangsung. Menurutnya, perpustakaan keliling dapat membantu meningkatkan minat baca anak-anak. Dukungan warga sangat diperlukan agar kegiatan tersebut dapat berjalan dengan baik.
+`,
     "text": "Apa yang dapat menyebabkan air terbuang percuma berdasarkan teks “Hemat Air, Selamatkan Masa Depan”?",
     "options": [
       "Mematikan keran setelah digunakan.",
