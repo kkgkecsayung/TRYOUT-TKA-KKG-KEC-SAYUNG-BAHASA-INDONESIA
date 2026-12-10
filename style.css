@@ -93,7 +93,7 @@ h1, h2, h3, .tryout-title, .timer {
 .logo-badge {
   width: auto;              /* Lebar mengikuti rasio asli gambar */
   max-width: 340px;         /* Batas lebar maksimal agar tetap rapi di sebelah judul */
-  height: 110px;            /* Atur tinggi banner sesuai selera */
+  height: 130px;            /* Atur tinggi banner sesuai selera */
   object-fit: contain;
   border-radius: 12px;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
