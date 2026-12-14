@@ -1,3 +1,4 @@
+```javascript
 // ==========================================
 // KONFIGURASI SUPABASE
 // ==========================================
@@ -323,11 +324,10 @@ $("filterPaketRank").addEventListener("change", renderStudentRankTable);
 // TAB 3: RENDER PERINGKAT SD DI KECAMATAN
 // ==========================================
 function getSchoolRanking() {
-  const paketFilter = $("filterPaketSchool").value;
-
-  const completed = lastResults.filter(
-    (r) =>
-      r.submitted_at !== null &&
+const paketFilter = $("filterPaketSchool").value;
+const completed = lastResults.filter(
+(r) =>
+r.submitted_at !== null &&
 (paketFilter === "ALL" || String(r.tryout_number || 1) === paketFilter)
 );
 const grouped = {};
@@ -489,4 +489,3 @@ s.minScore,
 ];
 downloadCSV("peringkat-sd-kecamatan.csv", rows);
 });
-
