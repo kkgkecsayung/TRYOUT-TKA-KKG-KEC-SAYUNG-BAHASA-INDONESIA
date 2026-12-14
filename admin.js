@@ -361,19 +361,18 @@ const tbody = $("schoolRankTable").querySelector("tbody");
 tbody.replaceChildren();
 rankedSchools.forEach((s, idx) => {
 const rank = idx + 1;
-let medal = #${rank};
+let medal = "#" + rank;
 if (rank === 1) medal = "🥇 1";
 if (rank === 2) medal = "🥈 2";
 if (rank === 3) medal = "🥉 3";
 const tr = document.createElement("tr");
-tr.innerHTML = `
-${medal}
-${s.school}
-${s.count} siswa
-${s.avgScore}
-${s.maxScore}
-${s.minScore}
-`;
+tr.innerHTML =
+  '<td class="rank-medal">' + medal + "</td>" +
+  "<td><strong>" + s.school + "</strong></td>" +
+  "<td>" + s.count + " siswa</td>" +
+  "<td><strong>" + s.avgScore + "</strong></td>" +
+  "<td>" + s.maxScore + "</td>" +
+  "<td>" + s.minScore + "</td>";
 tbody.append(tr);
 });
 }
@@ -433,7 +432,7 @@ r.elapsed_seconds ?? "",
 r.submitted_at ? "Selesai" : "Belum selesai",
 ]),
 ];
-downloadCSV(rekap-nilai-${schoolName}.csv, rows);
+downloadCSV("rekap-nilai-" + schoolName + ".csv", rows);
 });
 // 2. Unduh CSV Peringkat Siswa
 $("csvRankStudent").addEventListener("click", () => {
@@ -464,7 +463,7 @@ r.correct_count ?? 0,
 formatDuration(r.elapsed_seconds),
 ]),
 ];
-downloadCSV(peringkat-siswa-${scope}.csv, rows);
+downloadCSV("peringkat-siswa-" + scope + ".csv", rows);
 });
 // 3. Unduh CSV Peringkat SD
 $("csvRankSchool").addEventListener("click", () => {
