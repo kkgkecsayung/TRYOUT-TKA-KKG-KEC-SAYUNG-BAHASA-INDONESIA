@@ -27,7 +27,6 @@
 
     .hidden { display: none !important; }
 
-    /* Header */
     header {
       background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
       color: white;
@@ -44,7 +43,6 @@
       padding: 0 1rem;
     }
 
-    /* Card */
     .card {
       background: var(--card);
       border-radius: 12px;
@@ -53,7 +51,6 @@
       margin-bottom: 1.5rem;
     }
 
-    /* Login Form */
     .login-box { max-width: 420px; margin: 1rem auto; }
     .form-group { margin-bottom: 1rem; }
     .form-group label { display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem; }
@@ -66,7 +63,6 @@
       background: #fff;
     }
 
-    /* Buttons */
     button {
       cursor: pointer;
       border: none;
@@ -87,7 +83,6 @@
     .btn-danger { background: #fee2e2; color: #b91c1c; }
     .btn-danger:hover { background: #fecaca; }
 
-    /* Top Bar & Navigation Tabs */
     .top-bar {
       display: flex;
       justify-content: space-between;
@@ -116,7 +111,6 @@
       box-shadow: 0 2px 6px rgba(13, 148, 136, 0.3);
     }
 
-    /* Summary Cards */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -132,7 +126,6 @@
     .stat-card span { font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--muted); }
     .stat-card h3 { font-size: 1.6rem; color: var(--text); margin-top: 0.25rem; }
 
-    /* Filter Bar */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -147,7 +140,6 @@
     .filter-bar select { width: auto; min-width: 200px; flex: 1; max-width: 300px; }
     .actions-right { margin-left: auto; display: flex; gap: 0.5rem; flex-wrap: wrap; }
 
-    /* Table */
     .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.875rem; text-align: left; }
     th {
@@ -161,7 +153,6 @@
     td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); }
     tr:hover td { background: #f8fafc; }
 
-    /* Badges */
     .badge {
       display: inline-block;
       padding: 0.2rem 0.6rem;
@@ -209,13 +200,13 @@
     <div id="dashboard" class="card hidden">
       <div class="top-bar">
         <div class="tabs">
-          <button class="tab-btn active" data-tab="tab-rekap">📋 Rekap Nilai Siswa</button>
-          <button class="tab-btn" data-tab="tab-rank-student">🏆 Peringkat Siswa (SD &amp; Kec.)</button>
-          <button class="tab-btn" data-tab="tab-rank-school">🏫 Rekap Peringkat SD</button>
+          <button type="button" class="tab-btn active" data-tab="tab-rekap">📋 Rekap Nilai Siswa</button>
+          <button type="button" class="tab-btn" data-tab="tab-rank-student">🏆 Peringkat Siswa (SD &amp; Kec.)</button>
+          <button type="button" class="tab-btn" data-tab="tab-rank-school">🏫 Rekap Peringkat SD</button>
         </div>
         <div style="display: flex; gap: 0.5rem;">
-          <button id="refresh" class="btn-teal">↻ Muat Ulang Data</button>
-          <button id="logout" class="btn-danger">Keluar</button>
+          <button type="button" id="refresh" class="btn-teal">↻ Muat Ulang Data</button>
+          <button type="button" id="logout" class="btn-danger">Keluar</button>
         </div>
       </div>
 
@@ -254,7 +245,7 @@
             <option value="3">Paket 3</option>
           </select>
           <div class="actions-right">
-            <button id="csvRekap" class="btn-outline">⬇ Unduh CSV Rekap</button>
+            <button type="button" id="csvRekap" class="btn-outline">⬇ Unduh CSV Rekap</button>
           </div>
         </div>
 
@@ -293,7 +284,7 @@
             <option value="3">Paket 3</option>
           </select>
           <div class="actions-right">
-            <button id="csvRankStudent" class="btn-outline">⬇ Unduh CSV Peringkat Siswa</button>
+            <button type="button" id="csvRankStudent" class="btn-outline">⬇ Unduh CSV Peringkat Siswa</button>
           </div>
         </div>
 
@@ -306,3 +297,7 @@
                 <th>Asal Sekolah</th>
                 <th>No. Absen</th>
                 <th>Paket</th>
+                <th>Nilai</th>
+                <th>Benar</th>
+                <th>Durasi Pengerjaan</th>
+              </tr>
