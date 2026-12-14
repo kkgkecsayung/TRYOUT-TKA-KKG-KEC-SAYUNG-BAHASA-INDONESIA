@@ -1,5 +1,3 @@
-### 2. File Lengkap: `admin.js`
-```javascript
 // ==========================================
 // KONFIGURASI SUPABASE
 // ==========================================
@@ -492,14 +490,3 @@ s.minScore,
 downloadCSV("peringkat-sd-kecamatan.csv", rows);
 });
 
----
-
-### Langkah Pemasangan di GitHub
-1. Buka repositori **`TRYOUT-TKA-KKG-KEC-SAYUNG-BAHASA-INDONESIA`** di GitHub Anda.
-2. Buka file `admin.html`, klik ikon **Edit (pensil)**, ganti seluruh isinya dengan kode **File 1 (`admin.html`)** di atas, lalu klik **Commit changes**.
-3. Lakukan hal yang sama untuk file `admin.js` dengan kode **File 2 (`admin.js`)** di atas.
-4. Tunggu sekitar 1–2 menit hingga GitHub Pages selesai memperbarui halaman, lalu muat ulang (`Ctrl + Shift + R`) halaman admin Anda.
-
-<FollowUp>
-Setelah Anda mencobanya di GitHub Pages, beri tahu saya jika ada kendala tampilan atau jika Anda ingin menambahkan fitur lain seperti **kotak pencarian nama siswa** secara langsung.
-</FollowUp>
