@@ -3,7 +3,7 @@ const API_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co/functions/v1/tryout-ap
 const $ = (id) => document.getElementById(id);
 
 // Pengaturan Sertifikat
-const KKM_SERTIFIKAT = 80; // Batas minimal nilai untuk mendapat sertifikat
+const KKM_SERTIFIKAT = 0; // Batas minimal nilai untuk mendapat sertifikat
 const TEMPLATE_SERTIFIKAT = "template-sertifikat.png"; // Nama file gambar sertifikat di repositori
 
 // Pemilihan paket soal.
