@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Panel Guru - Tryout TKA SD</title>
   <script src="https://jsdelivr.net"></script>
-  <style>
+   <style>
     :root {
       --primary: #1d4ed8;
       --primary-hover: #1e40af;
@@ -301,16 +301,50 @@
                 <th>Benar</th>
                 <th>Durasi Pengerjaan</th>
               </tr>
-Semua Paket Tryout
-Paket 1
-Paket 2
-Paket 3
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
 
+      <!-- TAB 3: REKAP PERINGKAT SD -->
+      <div id="tab-rank-school" class="tab-content hidden">
+        <div class="filter-bar">
+          <select id="filterPaketSchool">
+            <option value="ALL">Semua Paket Tryout</option>
+            <option value="1">Paket 1</option>
+            <option value="2">Paket 2</option>
+            <option value="3">Paket 3</option>
+          </select>
+          <div class="actions-right">
+            <button type="button" id="csvRankSchool" class="btn-outline">⬇ Unduh CSV Peringkat SD</button>
+          </div>
+        </div>
 
-⬇ Unduh CSV Peringkat SD
+        <div class="table-wrap">
+          <table id="schoolRankTable">
+            <thead>
+              <tr>
+                <th>Peringkat SD</th>
+                <th>Nama Sekolah</th>
+                <th>Jumlah Siswa Selesai</th>
+                <th>Rata-Rata Nilai</th>
+                <th>Nilai Tertinggi</th>
+                <th>Nilai Terendah</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
 
+    <footer>
+      <p><a href="./index.html">&larr; Kembali ke tryout siswa</a></p>
+      <p style="margin-top: 0.25rem;">created by liestiyono-2026</p>
+    </footer>
+  </div>
 
-Peringkat SD	Nama Sekolah	Jumlah Siswa Selesai	Rata-Rata Nilai	Nilai Tertinggi	Nilai Terendah
-
-← Kembali ke tryout siswa
-created by liestiyono-2026
+  <script src="./admin.js"></script>
+</body>
+</html>
