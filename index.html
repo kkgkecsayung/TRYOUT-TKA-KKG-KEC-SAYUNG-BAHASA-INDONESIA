@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tryout TKA SD - Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="badge">✨ KKG KECAMATAN SAYUNG</span>
+        <h1>Tryout TKA SD</h1>
+        <p class="subtitle">Bahasa Indonesia · Latihan dan Evaluasi Mandiri</p>
+      </div>
+      <img src="badge-kepsek.png" alt="Logo Kepsek Sakti Mandraguna" class="hero-logo" />
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- MENU PEMILIHAN PAKET -->
+    <section id="tryoutMenu" class="card">
+      <div class="menu-header">
+        <div>
+          <span class="eyebrow">PILIH PAKET LATIHAN</span>
+          <h2>Menu Tryout Bahasa Indonesia</h2>
+          <p class="muted">Pilih paket tryout yang ingin dikerjakan. Setiap paket memiliki kumpulan soal dan rekap nilai tersendiri. Semangat mengerjakan!</p>
+        </div>
+        <img src="ilustrasi-globe.png" alt="Ilustrasi Pendidikan" class="menu-illustration" />
+      </div>
+
+      <div class="package-grid">
+        <button type="button" id="selectTryout1" class="package-card">
+          <span class="pkg-num">01</span>
+          <img src="ikon-soal.png" alt="Ikon Soal" class="pkg-icon" />
+          <h3>Tryout 1</h3>
+          <p>Paket soal tersedia · 30 soal</p>
+          <span class="pkg-cta">Pilih paket →</span>
+        </button>
+
+        <button type="button" id="selectTryout2" class="package-card">
+          <span class="pkg-num">02</span>
+          <img src="ikon-soal.png" alt="Ikon Soal" class="pkg-icon" />
+          <h3>Tryout 2</h3>
+          <p>Paket soal tersedia · 30 soal</p>
+          <span class="pkg-cta">Pilih paket →</span>
+        </button>
+
+        <button type="button" id="selectTryout3" class="package-card">
+          <span class="pkg-num">03</span>
+          <img src="ikon-soal.png" alt="Ikon Soal" class="pkg-icon" />
+          <h3>Tryout 3</h3>
+          <p>Paket soal tersedia · 30 soal</p>
+          <span class="pkg-cta">Pilih paket →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- FORM IDENTITAS SISWA -->
+    <section id="loginCard" class="card hidden">
+      <button type="button" id="backToMenu" class="btn-ghost">← Kembali ke menu paket</button>
+      <h2 id="loginTitle">Masuk Tryout 1</h2>
+      <p class="muted">Isi identitas dengan benar dan masukkan token bersama yang diberikan guru.</p>
+
+      <form id="startForm" class="form-grid">
+        <label>
+          <span>Asal sekolah</span>
+          <select id="school" required>
+            <option value="">-- Pilih asal sekolah --</option>
+            <option value="SDN BANJARSARI 1">SDN BANJARSARI 1</option>
+            <option value="SDN BANJARSARI 2">SDN BANJARSARI 2</option>
+            <option value="SDN BEDONO 1">SDN BEDONO 1</option>
+            <option value="SDN BULUSARI">SDN BULUSARI</option>
+            <option value="SDN JETAKSARI 1">SDN JETAKSARI 1</option>
+            <option value="SDN DALEMAN">SDN DALEMAN</option>
+            <option value="SDN DOMBO 1">SDN DOMBO 1</option>
+            <option value="SDN KALISARI 1">SDN KALISARI 1</option>
+            <option value="SDN KALISARI 3">SDN KALISARI 3</option>
+            <option value="SDN KARANGASEM 1">SDN KARANGASEM 1</option>
+            <option value="SDN KARANGASEM 2">SDN KARANGASEM 2</option>
+            <option value="SDN LOIRENG">SDN LOIRENG</option>
+            <option value="SDN PILANGSARI">SDN PILANGSARI</option>
+            <option value="SDN PURWOSARI 1">SDN PURWOSARI 1</option>
+            <option value="SDN PURWOSARI 2">SDN PURWOSARI 2</option>
+            <option value="SDN SAYUNG 1">SDN SAYUNG 1</option>
+            <option value="SDN SAYUNG 2">SDN SAYUNG 2</option>
+            <option value="SDN SAYUNG 3">SDN SAYUNG 3</option>
+            <option value="SDN SAYUNG 4">SDN SAYUNG 4</option>
+            <option value="SDN SIDOGEMAH 1">SDN SIDOGEMAH 1</option>
+            <option value="SDN SIDOGEMAH 2">SDN SIDOGEMAH 2</option>
+            <option value="SDN SIDOREJO 1">SDN SIDOREJO 1</option>
+            <option value="SDN SRIWULAN 1">SDN SRIWULAN 1</option>
+            <option value="SDN SRIWULAN 3">SDN SRIWULAN 3</option>
+            <option value="SDN SRIWULAN 4">SDN SRIWULAN 4</option>
+            <option value="SDN SURODADI 1">SDN SURODADI 1</option>
+            <option value="SDN SURODADI 2">SDN SURODADI 2</option>
+            <option value="SDN TAMBAKROTO">SDN TAMBAKROTO</option>
+            <option value="SDN TIMBULSLOKO 1">SDN TIMBULSLOKO 1</option>
+            <option value="SDN TIMBULSLOKO 2">SDN TIMBULSLOKO 2</option>
+            <option value="SDN TUGU 1">SDN TUGU 1</option>
+            <option value="SDN PRAMPELAN 1">SDN PRAMPELAN 1</option>
+            <option value="SD IT SITI SULAECHAH 2">SD IT SITI SULAECHAH 2</option>
+            <option value="SDN BEDONO 3">SDN BEDONO 3</option>
+            <option value="SDN TUGU 2">SDN TUGU 2</option>
+            <option value="SDN MENUR MRANGGEN">SDN MENUR MRANGGEN</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Nama lengkap</span>
+          <input type="text" id="studentName" placeholder="Masukkan nama lengkap" required />
+        </label>
+
+        <div class="form-row">
+          <label>
+            <span>Nomor absen</span>
+            <input type="number" id="attendance" min="1" max="99" placeholder="1 - 99" required />
+          </label>
+
+          <label>
+            <span>Token tryout</span>
+            <input type="password" id="studentPassword" placeholder="Masukkan token" required />
+          </label>
+        </div>
+
+        <p id="loginMessage" class="status-msg"></p>
+        <button type="submit" class="btn-primary">🚀 Mulai Tryout Sekarang</button>
+      </form>
+
+      <div class="tips-box">
+        <img src="siswa-membaca.png" alt="Siswa Membaca Buku" class="tips-img" />
+        <div>
+          <strong>💡 Tips Mengerjakan:</strong>
+          <p>Baca teks bacaan dengan teliti sebelum memilih jawaban yang paling tepat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN PENGERJAAN SOAL -->
+    <section id="quizCard" class="card hidden">
+      <div class="quiz-topbar">
+        <div>
+          <span class="eyebrow">PESERTA UJIAN</span>
+          <div id="who" class="who-text"></div>
+        </div>
+        <div class="timer-box">
+          <span>Sisa Waktu</span>
+          <strong id="timer">60:00</strong>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div id="progressBar" class="progress-fill"></div>
+      </div>
+      <p id="quizMessage" class="status-msg"></p>
+
+      <div id="passageBox" class="passage-box hidden"></div>
+
+      <div class="question-area">
+        <span id="questionCount" class="q-badge">Soal 1 dari 30</span>
+        <h2 id="questionText"></h2>
+        <div id="choices" class="choices-list"></div>
+      </div>
+
+      <div class="nav-section">
+        <p class="nav-label">Navigasi Nomor Soal:</p>
+        <div id="questionNav" class="nav-grid"></div>
+      </div>
+
+      <div class="quiz-actions">
+        <button type="button" id="prevBtn" class="btn-secondary">← Sebelumnya</button>
+        <button type="button" id="nextBtn" class="btn-secondary">Berikutnya →</button>
+        <button type="button" id="submitBtn" class="btn-success">✅ Kumpulkan Jawaban</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN HASIL AKHIR & SERTIFIKAT -->
+    <section id="resultCard" class="card hidden">
+      <div class="result-header" style="text-align: center;">
+        <div style="font-size: 3rem; margin-bottom: 8px;">🏆</div>
+        <h2>Tryout Selesai!</h2>
+        <p id="resultText" style="font-size: 1.1rem; font-weight: 600; margin: 10px 0;"></p>
+        <p class="muted">Nilai telah otomatis dikirim untuk direkap oleh guru.</p>
+      </div>
+
+      <!-- AREA UCAPAN SELAMAT & UNDUH SERTIFIKAT (OTOMATIS MUNCUL JIKA NILAI >= KKM) -->
+      <div id="certificateBox" class="hidden" style="margin: 22px 0; padding: 20px; background: #ecfdf5; border: 2px solid #10b981; border-radius: 14px; text-align: center;">
+        <p style="color: #065f46; font-weight: 700; font-size: 1.1rem; margin: 0 0 8px 0;">
+          🎉 Selamat! Anda Meraih Nilai Tinggi!
+        </p>
+        <p style="color: #047857; font-size: 0.95rem; margin: 0 0 16px 0;">
+          Atas capaian luar biasa tersebut, Anda berhak mendapatkan Sertifikat Penghargaan Tryout TKA SD.
+        </p>
+        <button type="button" id="downloadCertBtn" style="background: #059669; color: #ffffff; border: none; padding: 12px 24px; border-radius: 10px; font-size: 1rem; font-weight: 700; cursor: pointer; box-shadow: 0 4px 10px rgba(5, 150, 105, 0.25);">
+          📄 Unduh Sertifikat (PDF)
+        </button>
+      </div>
+
+      <div class="review-section" style="margin-top: 28px;">
+        <h3>📖 Pembahasan Soal</h3>
+        <div id="reviewList" class="review-list"></div>
+      </div>
+
+      <div style="margin-top: 24px; text-align: center;">
+        <button type="button" onclick="location.reload()" class="btn-primary">🏠 Kembali ke Halaman Awal</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Tryout TKA SD KKG Kec. Sayung · Made and compiled by <strong>liestiyono</strong> · 2026</p>
+    </div>
+  </footer>
+
+  <!-- Library jsPDF untuk mencetak sertifikat -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Bank Soal -->
+  <script src="questions.js"></script>
+  <script src="questions-paket2.js"></script>
+  <script src="questions-paket3.js"></script>
+
+  <!-- Logika Aplikasi -->
+  <script src="app.js"></script>
+</body>
+</html>
