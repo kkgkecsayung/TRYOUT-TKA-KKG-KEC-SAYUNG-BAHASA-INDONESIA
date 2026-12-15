@@ -13,8 +13,10 @@ let selectedTryout = 1;
 let activeQuestions = window.TRYOUT_QUESTIONS;
 
 function chooseTryout(number) {
-  selectedTryout = number;
-  if (number === 3) {
+ selectedTryout = number;
+  if (number === 4) {
+    activeQuestions = window.TRYOUT_QUESTIONS_PAKET_4;
+  } else if (number === 3) {
     activeQuestions = window.TRYOUT_QUESTIONS_PAKET_3;
   } else if (number === 2) {
     activeQuestions = window.TRYOUT_QUESTIONS_PAKET_2;
