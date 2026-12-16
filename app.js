@@ -38,6 +38,7 @@ function chooseTryout(number) {
 $("selectTryout1")?.addEventListener("click", () => chooseTryout(1));
 $("selectTryout2")?.addEventListener("click", () => chooseTryout(2));
 $("selectTryout3")?.addEventListener("click", () => chooseTryout(3));
+$("selectTryout4")?.addEventListener("click", () => chooseTryout(4));
 
 $("backToMenu")?.addEventListener("click", () => {
   loginCard.classList.add("hidden");
