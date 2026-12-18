@@ -14,9 +14,7 @@ let activeQuestions = window.TRYOUT_QUESTIONS;
 
 function chooseTryout(number) {
  selectedTryout = number;
-  if (number === 4) {
-    activeQuestions = window.TRYOUT_QUESTIONS_PAKET_4;
-  } else if (number === 3) {
+   } else if (number === 3) {
     activeQuestions = window.TRYOUT_QUESTIONS_PAKET_3;
   } else if (number === 2) {
     activeQuestions = window.TRYOUT_QUESTIONS_PAKET_2;
@@ -38,7 +36,6 @@ function chooseTryout(number) {
 $("selectTryout1")?.addEventListener("click", () => chooseTryout(1));
 $("selectTryout2")?.addEventListener("click", () => chooseTryout(2));
 $("selectTryout3")?.addEventListener("click", () => chooseTryout(3));
-$("selectTryout4")?.addEventListener("click", () => chooseTryout(4));
 
 $("backToMenu")?.addEventListener("click", () => {
   loginCard.classList.add("hidden");
